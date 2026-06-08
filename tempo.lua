@@ -6,8 +6,9 @@ local tempo = {
 }
 
 tempo.steps = {
-    { id = "threads_publish", iterations = 6,  wait = "30m" },
-    { id = "threads_comment", wait = "10m" },
+
+    { id = "threads_publish", iterations = 6},
+    { id = "threads_comment"},
     { id = "email" },
-    { id = "vc",              iterations = 25, wait = "5m" },
+    { id = "vc",              iterations = 25},
 }
