@@ -11,14 +11,14 @@ end
 
 tempo.steps = {
     { 
-        id = "threads_publish", 
+        id = "threads_comment_finder", 
         iterations = 6,
         fill = {
             A = today(),
         },
     },
     { 
-        id = "threads_comment",
+        id = "threads_comment_answer",
         iterations = 10,
         fill = {
             A = today(),
