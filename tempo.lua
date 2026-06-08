@@ -5,10 +5,23 @@ local tempo = {
     timezone = "Europe/Moscow",
 }
 
-tempo.steps = {
+local function today()
+    return os.date("%Y-%m-%d")
+end
 
-    { id = "threads_publish", iterations = 6},
-    { id = "threads_comment"},
-    { id = "email" },
-    { id = "vc",              iterations = 25},
+tempo.steps = {
+    { 
+        id = "threads_publish", 
+        iterations = 6,
+        fill = {
+            A = today(),
+        },
+    },
+    { 
+        id = "threads_comment",
+        iterations = 10,
+        fill = {
+            A = today(),
+        },
+    },
 }
